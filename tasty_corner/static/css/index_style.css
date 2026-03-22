@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.roboto-slab-body {
+    font-family: "Roboto Slab", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+header {
+    background: #403A3A;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 1.5rem;
+    align-items: center;
+}
+
+.header-title {
+    color: #FBD455;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 3rem;
+}
+
+nav ul li a{
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+nav ul li a:hover {
+    color: #FBD455;
+    transition: 0.3s ease-in-out;
+}
+
+article {
+    background: url("../images/main_dishes.png");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+article .article-content {
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    gap: 1em;
+}
+
+article .article-content h2 {
+    font-size: 3rem;
+}
+
+article .article-content p {
+    font-size: 1.5rem;
+    width: 80%;
+}
+
+
+footer {
+    background: #403A3A;
+    color: #FFFFFF;
+    height: 10vh;
+}
+
+footer .footer-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}

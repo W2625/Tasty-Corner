@@ -1,0 +1,15 @@
+{% extends "tasty_corner/layout.html" %}
+{% load static %}
+{% block css %}
+    <link rel="stylesheet" href="{% static 'css/index_style.css' %}">
+{% endblock %}
+
+{% block content %}
+    <article>
+        <div class="article-content">
+            <h2>{{ nav }}</h2>
+            <p>{{ nav_p }}</p>
+        </div>
+    </article>
+    
+{% endblock %}
